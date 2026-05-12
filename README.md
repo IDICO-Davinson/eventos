@@ -12,6 +12,7 @@ Centralizar flujos de eventos que integran NetSuite, Salesforce y Tableau, mante
 |---|---|---|---|
 | `farmer_event_outside` | `KNIME_project_farmer_event_outside` | Consolida eventos outside/farmer desde NetSuite y Salesforce y publica datasets en Tableau | Migrado / pendiente de validacion funcional |
 | `events_spot_buy` | `KNIME_project_events_spot_buy` | Consolida eventos spot buy desde NetSuite y Salesforce y publica dataset en Tableau | Migrado / pendiente de validacion funcional |
+| `events_sievo` | `KNIME_project_events_SIEVO` | Consolida eventos SIEVO desde NetSuite y Salesforce y publica dataset en Tableau | Migrado / pendiente de validacion funcional |
 
 ## Estructura
 

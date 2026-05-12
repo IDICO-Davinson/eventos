@@ -1,0 +1,12 @@
+SELECT 
+  Id,
+  Subject,
+  Who.Name, 
+  CreatedDate,
+  EndDate,
+  Owner.Name,
+  EventSubtype,
+  status_event__c,
+  AccountId,
+  CreatedBy.Name
+FROM Event
