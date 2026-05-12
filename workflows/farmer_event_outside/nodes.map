@@ -1,0 +1,16 @@
+# Ruta relativa a workflow/. Columnas separadas por tabs.
+
+ARREGLAR ORG (#101)/Python Script _legacy_ (#333)/settings.xml	python	python/python_101_333.py
+ARREGLAR ORG (#101)/Python Script _legacy_ (#336)/settings.xml	python	python/python_101_336.py
+DB Connector (#1678)/settings.xml	replace
+Salesforce Connector (#305)/settings.xml	replace
+Send to Tableau Server (#1302)/settings.xml	replace
+Send to Tableau Server (#308)/settings.xml	replace
+calcular eve (#397)/DB Connector (#596)/settings.xml	replace
+calcular eve (#397)/DB Connector (#597)/settings.xml	replace
+calcular eve (#397)/Python Script _legacy_ (#380)/settings.xml	python	python/python_397_380.py
+calcular eve (#397)/Python Script _legacy_ (#393)/settings.xml	python	python/python_397_393.py
+calcular eve (#397)/Python Script _legacy_ (#421)/settings.xml	python	python/python_397_421.py
+calcular eve (#397)/Python Script _legacy_ (#438)/settings.xml	python	python/python_397_438.py
+super (#1672)/Python Source _legacy_ (#1)/settings.xml	python	python/python_1672_1.py
+super (#1672)/Variable to Credentials (#3)/settings.xml	replace

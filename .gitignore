@@ -1,0 +1,42 @@
+# Local secrets
+config/env.local.txt
+
+# KNIME runtime
+.metadata/
+.artifacts/
+.knimeLock
+.savedWithData
+**/internal/
+**/internalTables/
+**/port_*/
+*.knwf
+*.table
+workflow/.metadata/
+workflow/Example Workflows/
+workflows/*/workflow/.metadata/
+workflows/*/workflow/Example Workflows/
+workflows/*/workflow/.artifacts/
+workflows/*/workflow/.savedWithData
+workflows/*/workflow/.knimeLock
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# Logs / output
+logs/*.log
+output/*
+!output/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
