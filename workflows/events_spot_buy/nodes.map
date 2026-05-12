@@ -1,0 +1,25 @@
+# Ruta relativa a workflow/. Columnas separadas por tabs.
+
+Company nets (#413)/Component (#384)/Python Script _legacy_ (#380)/settings.xml	python	python/python_413_384_380.py
+Company nets (#413)/Component (#384)/_ (#74)/control (#64)/Python Script _legacy_ (#63)/settings.xml	python	python/python_413_384_74_64_63.py
+Python Source _legacy_ (#401)/settings.xml	python	python/python_401.py
+arreglar fec (#389)/Component (#74)/_ (#74)/control (#64)/Python Script _legacy_ (#63)/settings.xml	python	python/python_389_74_74_64_63.py
+Column Filter (#388)/settings.xml	replace
+Column Filter (#395)/settings.xml	replace
+Company nets (#413)/Column Filter (#336)/settings.xml	replace
+DB Connector (#415)/settings.xml	replace
+DB Connector (#63)/settings.xml	replace
+GroupBy (#418)/settings.xml	replace
+Joiner (#396)/settings.xml	replace
+Row Filter (#387)/settings.xml	replace
+Salesforce Connector (#89)/settings.xml	replace
+Salesforce SOQL (#386)/settings.xml	replace
+Salesforce Simple Query (#405)/settings.xml	replace
+Send to Tableau Server (#408)/settings.xml	replace
+Table Row to Variable (#402)/settings.xml	replace
+Variable to Credentials (#403)/settings.xml	replace
+arrglar fech (#392)/Column Filter (#45)/settings.xml	replace
+arrglar fech (#392)/Column Renamer (#50)/settings.xml	replace
+arrglar fech (#392)/Column Resorter (#43)/settings.xml	replace
+arrglar fech (#392)/String to Date_Time (#54)/settings.xml	replace
+arrglar fech (#392)/String to Date_Time (#70)/settings.xml	replace
